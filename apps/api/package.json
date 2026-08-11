@@ -18,7 +18,7 @@
     "#src/*": "./src/*.ts"
   },
   "dependencies": {
-    "@fastify/aws-lambda": "^6.4.0",
+    "@fastify/aws-lambda": "^6.4.1",
     "@fastify/cors": "^11.3.0",
     "fastify": "^5.10.0",
     "pino-pretty": "^13.1.3"
