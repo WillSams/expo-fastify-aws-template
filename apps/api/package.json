@@ -29,7 +29,7 @@
     "@types/node": "^26.1.1",
     "@types/supertest": "^7.2.0",
     "@typescript-eslint/eslint-plugin": "^8.64.0",
-    "esbuild": "^0.28.1",
+    "esbuild": "^0.28.2",
     "eslint": "^10.7.0",
     "husky": "^9.1.7",
     "jest": "^30.4.2",
